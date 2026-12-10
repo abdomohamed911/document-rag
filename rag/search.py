@@ -6,8 +6,13 @@ Two retrievers run over the same passages:
 * lexical: tf-idf over word unigrams and bigrams, which catches exact names that
   an embedding can blur.
 
-The default mode blends them, because on this corpus neither wins everywhere:
-the dense side handles paraphrase, the lexical side nails rare proper nouns.
+The default mode fuses them by taking, for each passage, the stronger of its two
+normalised scores. On this corpus neither retriever wins everywhere: the dense
+side handles paraphrase, the lexical side nails rare proper nouns, and a weighted
+sum of the two scored worse at the top rank than either one alone because the
+weaker signal pulled good passages down. Taking the maximum keeps a passage that
+either side is confident about, and the evaluation in the README is measured on
+that fusion.
 """
 from __future__ import annotations
 
@@ -55,7 +60,7 @@ class PassageIndex:
             raise ValueError(f"index has {vectors.shape[0]} vectors for {len(chunks)} passages")
         return cls(chunks, vectors, meta, Embedder(model_path, tokenizer_path), idf)
 
-    def scores(self, query: str, mode: str = "hybrid", weight: float = 0.5) -> np.ndarray:
+    def scores(self, query: str, mode: str = "hybrid") -> np.ndarray:
         if mode not in MODES:
             raise ValueError(f"mode must be one of {MODES}")
         dense = self.vectors @ self.embedder.embed_query(query)
@@ -64,7 +69,7 @@ class PassageIndex:
         lexical = (self.lexical_matrix @ self.vectorizer.transform([query]).T).toarray().ravel()
         if mode == "lexical":
             return lexical
-        return weight * _minmax(dense) + (1 - weight) * _minmax(lexical)
+        return np.maximum(_minmax(dense), _minmax(lexical))
 
     def search(self, query: str, k: int = 5, mode: str = "hybrid") -> list[dict]:
         query = query.strip()

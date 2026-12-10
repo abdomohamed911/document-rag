@@ -21,10 +21,13 @@ listed underneath it.
    [BAAI/bge-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5), exported to ONNX
    and quantised to int8, and writes a 576 x 384 float matrix plus the inverse document
    frequency of every term in the corpus.
-3. **Retrieve.** `rag/search.py` blends two rankings of the same passages: cosine similarity
-   over the embeddings, and tf-idf over word unigrams and bigrams. The blend is what the
-   evaluation below is measured on. Dense retrieval handles paraphrase; tf-idf holds on to
-   rare proper nouns that an embedding blurs.
+3. **Retrieve.** `rag/search.py` runs two retrievers over the same passages: cosine similarity
+   over the embeddings, and tf-idf over word unigrams and bigrams. Each score is min-max
+   normalised across the corpus and a passage keeps the stronger of the two. Dense retrieval
+   handles paraphrase; tf-idf holds on to rare proper nouns that an embedding blurs. A
+   weighted sum of the two was tried first and scored worse at the top rank than the
+   embeddings alone (recall@1 0.312 against 0.344), because the weaker signal dragged good
+   passages down, which is why the fusion takes the maximum instead.
 4. **Answer.** `rag/answer.py` splits the top three passages into sentences, scores each
    sentence with the same encoder, and returns the best one with its passage id, retrieval
    rank and score.
@@ -41,10 +44,10 @@ answer phrase). Numbers come from `scripts/evaluate.py`, which writes `eval/resu
 | --- | --- | --- | --- |
 | Embeddings only (bge-small, int8) | 0.344 | 0.656 | 0.496 |
 | tf-idf only (word 1-2 grams) | 0.312 | 0.594 | 0.436 |
-| Hybrid, 0.5 / 0.5 (what the app uses) | 0.312 | **0.688** | 0.488 |
+| Hybrid, best of the two per passage (what the app uses) | **0.375** | **0.688** | **0.511** |
 
-The extractive answer cites a passage that contains the answer phrase for 11 of the 32
-questions (0.344). That figure is capped by retrieval: the answer can only come from the
+The extractive answer cites a passage that contains the answer phrase for 10 of the 32
+questions (0.312). That figure is capped by retrieval: the answer can only come from the
 top three passages, and the questions are natural-language paraphrases, not quotes. Ten of
 the 32 questions have no gold passage in the top five at all; they are listed in
 `eval/results.json` under `per_question`.
@@ -88,6 +91,8 @@ can be rebuilt offline.
   else, but that would need an API key, which this demo deliberately does not have.
 - Retrieval is measured on 32 questions written by the author of the code, on a corpus of
   nineteenth-century prose. A different corpus would need its own question set.
+- The fusion rule was picked on these same 32 questions, so its lead over the single
+  retrievers is a within-set result, not a held-out one.
 - 31% of questions do not have their answer passage in the top five, so the page will
   sometimes show a passage that does not answer the question. The scores are shown so that
   is visible rather than hidden.

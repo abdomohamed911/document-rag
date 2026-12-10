@@ -59,8 +59,9 @@ PAGE = """<!doctype html>
 <body>
 <main>
   <h1>Passage search over Sherlock Holmes</h1>
-  <p class="lede">Ask a question about the twelve stories. Every passage is embedded with a sentence encoder,
-  the closest ones are retrieved, and the answer is a sentence copied from the best match.</p>
+  <p class="lede">Ask a question about the twelve stories. Every passage is embedded with a sentence encoder and
+  also indexed by tf-idf, a passage keeps the stronger of its two scores, and the answer is a sentence copied
+  from the best match.</p>
   <form action="/search" method="get">
     <input type="search" name="q" value="{query}" placeholder="Ask about a story, a person or an object" aria-label="Question">
     <button type="submit">Search</button>

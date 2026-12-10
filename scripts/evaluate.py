@@ -92,7 +92,7 @@ def main() -> None:
         for mode, label in (
             ("dense", index.meta["model"]),
             ("lexical", "tf-idf (word 1-2 grams)"),
-            ("hybrid", "hybrid (dense + tf-idf, 0.5 each)"),
+            ("hybrid", "hybrid (best of dense and tf-idf, per passage)"),
         )
         for rows in [rows_by_mode[mode]]
     }

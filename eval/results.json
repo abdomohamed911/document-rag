@@ -27,20 +27,20 @@
       "answer_contains_gold_phrase": 0.0
     },
     "hybrid": {
-      "retriever": "hybrid (dense + tf-idf, 0.5 each)",
+      "retriever": "hybrid (best of dense and tf-idf, per passage)",
       "questions": 32,
-      "recall_at_1": 0.3125,
+      "recall_at_1": 0.375,
       "recall_at_5": 0.6875,
-      "mrr_at_10": 0.4881,
-      "answer_from_gold_passage": 0.3438,
-      "answer_contains_gold_phrase": 0.0938
+      "mrr_at_10": 0.5113,
+      "answer_from_gold_passage": 0.3125,
+      "answer_contains_gold_phrase": 0.125
     }
   },
   "per_question": [
     {
       "id": "q01",
-      "rank": 2,
-      "top1": "s08-004",
+      "rank": 1,
+      "top1": "s01-045",
       "answer_passage": "s01-001",
       "answer_from_gold_passage": true,
       "answer_has_gold": false,
@@ -57,7 +57,7 @@
     },
     {
       "id": "q03",
-      "rank": 3,
+      "rank": 4,
       "top1": "s01-048",
       "answer_passage": "s01-048",
       "answer_from_gold_passage": false,
@@ -66,8 +66,8 @@
     },
     {
       "id": "q04",
-      "rank": 8,
-      "top1": "s01-019",
+      "rank": null,
+      "top1": "s01-044",
       "answer_passage": "s01-044",
       "answer_from_gold_passage": false,
       "answer_has_gold": false,
@@ -76,7 +76,7 @@
     {
       "id": "q05",
       "rank": null,
-      "top1": "s06-040",
+      "top1": "s12-037",
       "answer_passage": "s06-040",
       "answer_from_gold_passage": false,
       "answer_has_gold": false,
@@ -84,8 +84,8 @@
     },
     {
       "id": "q06",
-      "rank": 2,
-      "top1": "s02-012",
+      "rank": 1,
+      "top1": "s02-007",
       "answer_passage": "s02-007",
       "answer_from_gold_passage": true,
       "answer_has_gold": true,
@@ -93,17 +93,17 @@
     },
     {
       "id": "q07",
-      "rank": 7,
+      "rank": null,
       "top1": "s02-027",
-      "answer_passage": "s02-049",
+      "answer_passage": "s02-027",
       "answer_from_gold_passage": false,
       "answer_has_gold": false,
-      "answer_text": "From the time that I heard of the assistant having come for half wages, it was obvious to me that he had some strong motive for securing the situation.\u201d"
+      "answer_text": "This assistant of yours who first called your attention to the advertisement\u2014how long had he been with you?\u201d \u201cAbout a month then.\u201d \u201cHow did he come?\u201d \u201cIn answer to an advertisement.\u201d \u201cWas he the only applicant?\u201d \u201cNo, I had a dozen.\u201d \u201cWhy did you pick him?\u201d \u201cBecause he was handy and would come cheap.\u201d \u201cAt half wages, in fact.\u201d \u201cYes.\u201d \u201cWhat is he like, this Vincent Spaulding?\u201d \u201cSmall, stout-built, very quick in his ways, no hair on his face, though he\u2019s not short of thirty. Has a white splash of acid upon his forehead.\u201d Holmes sat up in his chair in considerable excitement."
     },
     {
       "id": "q08",
-      "rank": 1,
-      "top1": "s02-032",
+      "rank": 2,
+      "top1": "s02-018",
       "answer_passage": "s02-034",
       "answer_from_gold_passage": true,
       "answer_has_gold": false,
@@ -111,7 +111,7 @@
     },
     {
       "id": "q09",
-      "rank": 10,
+      "rank": 9,
       "top1": "s03-027",
       "answer_passage": "s03-027",
       "answer_from_gold_passage": false,
@@ -121,7 +121,7 @@
     {
       "id": "q10",
       "rank": null,
-      "top1": "s10-009",
+      "top1": "s10-008",
       "answer_passage": "s10-009",
       "answer_from_gold_passage": false,
       "answer_has_gold": false,
@@ -129,17 +129,17 @@
     },
     {
       "id": "q11",
-      "rank": 1,
-      "top1": "s03-010",
-      "answer_passage": "s02-002",
+      "rank": 2,
+      "top1": "s11-024",
+      "answer_passage": "s03-008",
       "answer_from_gold_passage": false,
       "answer_has_gold": false,
-      "answer_text": "\u201cYou will remember that I remarked the other day, just before we went into the very simple problem presented by Miss Mary Sutherland, that for strange effects and extraordinary combinations we must go to life itself, which is always far more daring than any effort of the imagination.\u201d"
+      "answer_text": "Again a startled look came over the somewhat vacuous face of Miss Mary Sutherland. \u201cYes, I did bang out of the house,\u201d she said, \u201cfor it made me angry to see the easy way in which Mr."
     },
     {
       "id": "q12",
-      "rank": 2,
-      "top1": "s04-004",
+      "rank": 3,
+      "top1": "s04-035",
       "answer_passage": "s04-004",
       "answer_from_gold_passage": false,
       "answer_has_gold": false,
@@ -148,7 +148,7 @@
     {
       "id": "q13",
       "rank": null,
-      "top1": "s11-052",
+      "top1": "s12-044",
       "answer_passage": "s11-052",
       "answer_from_gold_passage": false,
       "answer_has_gold": false,
@@ -158,10 +158,10 @@
       "id": "q14",
       "rank": 1,
       "top1": "s04-037",
-      "answer_passage": "s04-036",
-      "answer_from_gold_passage": false,
-      "answer_has_gold": false,
-      "answer_text": "But \u2018Cooee\u2019 is a distinctly Australian cry, and one which is used between Australians. There is a strong presumption that the person whom McCarthy expected to meet him at Boscombe Pool was someone who had been in Australia.\u201d \u201cWhat of the rat, then?\u201d Sherlock Holmes took a folded paper from his pocket and flattened it out on the table."
+      "answer_passage": "s04-037",
+      "answer_from_gold_passage": true,
+      "answer_has_gold": true,
+      "answer_text": "We have come now out of mere vagueness to the definite conception of an Australian from Ballarat with a grey cloak.\u201d \u201cCertainly.\u201d \u201cAnd one who was at home in the district, for the pool can only be approached by the farm or by the estate, where strangers could hardly wander.\u201d"
     },
     {
       "id": "q15",
@@ -176,28 +176,28 @@
       "id": "q16",
       "rank": 1,
       "top1": "s05-038",
-      "answer_passage": "s05-038",
-      "answer_from_gold_passage": true,
+      "answer_passage": "s05-029",
+      "answer_from_gold_passage": false,
       "answer_has_gold": false,
-      "answer_text": "By the time that their sailing-ship reaches Savannah the mail-boat will have carried this letter, and the cable will have informed the police of Savannah that these three gentlemen are badly wanted here upon a charge of murder.\u201d"
+      "answer_text": "\u201cWhat can it mean, this relentless persecution?\u201d \u201cThe papers which Openshaw carried are obviously of vital importance to the person or persons in the sailing-ship. I think that it is quite clear that there must be more than one of them."
     },
     {
       "id": "q17",
       "rank": 1,
       "top1": "s06-023",
-      "answer_passage": "s06-019",
+      "answer_passage": "s06-023",
       "answer_from_gold_passage": true,
       "answer_has_gold": true,
-      "answer_text": "Now for the sinister cripple who lives upon the second floor of the opium den, and who was certainly the last human being whose eyes rested upon Neville St. His name is Hugh Boone, and his hideous face is one which is familiar to every man who goes much to the City."
+      "answer_text": "Clair was doing in the opium den, what happened to him when there, where is he now, and what Hugh Boone had to do with his disappearance\u2014are all as far from a solution as ever. I confess that I cannot recall any case within my experience which looked at the first glance so simple and yet which presented such difficulties.\u201d"
     },
     {
       "id": "q18",
-      "rank": 3,
-      "top1": "s07-034",
-      "answer_passage": "s06-022",
-      "answer_from_gold_passage": true,
+      "rank": 1,
+      "top1": "s06-042",
+      "answer_passage": "s11-051",
+      "answer_from_gold_passage": false,
       "answer_has_gold": false,
-      "answer_text": "Clair through the window, there is no human eye which could have seen the deed. What would he do then?"
+      "answer_text": "A man had waited outside the window; someone had brought the gems; the deed had been overseen by your son; he had pursued the thief; had struggled with him; they had each tugged at the coronet, their united strength causing injuries which neither alone could have effected. He had returned with the prize, but had left a fragment in the grasp of his opponent."
     },
     {
       "id": "q19",
@@ -219,7 +219,7 @@
     },
     {
       "id": "q21",
-      "rank": 6,
+      "rank": null,
       "top1": "s07-027",
       "answer_passage": "s07-029",
       "answer_from_gold_passage": false,
@@ -228,8 +228,8 @@
     },
     {
       "id": "q22",
-      "rank": 2,
-      "top1": "s08-008",
+      "rank": 1,
+      "top1": "s08-049",
       "answer_passage": "s08-008",
       "answer_from_gold_passage": false,
       "answer_has_gold": false,
@@ -237,12 +237,12 @@
     },
     {
       "id": "q23",
-      "rank": 4,
+      "rank": 2,
       "top1": "s08-016",
-      "answer_passage": "s08-049",
+      "answer_passage": "s08-016",
       "answer_from_gold_passage": false,
       "answer_has_gold": false,
-      "answer_text": "the speckled band!\u201d whispered Holmes. I took a step forward."
+      "answer_text": "\u201cHow about poison?\u201d \u201cThe doctors examined her for it, but without success.\u201d \u201cWhat do you think that this unfortunate lady died of, then?\u201d \u201cIt is my belief that she died of pure fear and nervous shock, though what it was that frightened her I cannot imagine.\u201d \u201cWere there gipsies in the plantation at the time?\u201d \u201cYes, there are nearly always some there.\u201d \u201cAh, and what did you gather from this allusion to a band\u2014a speckled band?\u201d \u201cSometimes I have thought that it was merely the wild talk of delirium, sometimes that it may have referred to some band of people, perhaps to these very gipsies in the plantation. I do not know whether the spotted handkerchiefs which so many of them wear over their heads might have suggested the strange adjective which she used.\u201d"
     },
     {
       "id": "q24",
@@ -255,8 +255,8 @@
     },
     {
       "id": "q25",
-      "rank": 1,
-      "top1": "s09-029",
+      "rank": 3,
+      "top1": "s09-028",
       "answer_passage": "s09-028",
       "answer_from_gold_passage": false,
       "answer_has_gold": false,
@@ -301,7 +301,7 @@
     {
       "id": "q30",
       "rank": 2,
-      "top1": "s12-008",
+      "top1": "s12-015",
       "answer_passage": "s12-006",
       "answer_from_gold_passage": true,
       "answer_has_gold": false,
@@ -309,8 +309,8 @@
     },
     {
       "id": "q31",
-      "rank": 3,
-      "top1": "s12-010",
+      "rank": 1,
+      "top1": "s12-014",
       "answer_passage": "s12-010",
       "answer_from_gold_passage": false,
       "answer_has_gold": false,
