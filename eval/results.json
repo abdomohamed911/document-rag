@@ -1,0 +1,329 @@
+{
+  "index": {
+    "model": "BAAI/bge-small-en-v1.5 (int8 ONNX)",
+    "dimension": 384,
+    "passages": 576,
+    "built_at": "2026-12-10T19:16:29+00:00",
+    "embed_seconds": 30.5,
+    "passages_per_second": 18.9
+  },
+  "summaries": {
+    "dense": {
+      "retriever": "BAAI/bge-small-en-v1.5 (int8 ONNX)",
+      "questions": 32,
+      "recall_at_1": 0.3438,
+      "recall_at_5": 0.6562,
+      "mrr_at_10": 0.4961,
+      "answer_from_gold_passage": 0.0,
+      "answer_contains_gold_phrase": 0.0
+    },
+    "lexical": {
+      "retriever": "tf-idf (word 1-2 grams)",
+      "questions": 32,
+      "recall_at_1": 0.3125,
+      "recall_at_5": 0.5938,
+      "mrr_at_10": 0.436,
+      "answer_from_gold_passage": 0.0,
+      "answer_contains_gold_phrase": 0.0
+    },
+    "hybrid": {
+      "retriever": "hybrid (dense + tf-idf, 0.5 each)",
+      "questions": 32,
+      "recall_at_1": 0.3125,
+      "recall_at_5": 0.6875,
+      "mrr_at_10": 0.4881,
+      "answer_from_gold_passage": 0.3438,
+      "answer_contains_gold_phrase": 0.0938
+    }
+  },
+  "per_question": [
+    {
+      "id": "q01",
+      "rank": 2,
+      "top1": "s08-004",
+      "answer_passage": "s01-001",
+      "answer_from_gold_passage": true,
+      "answer_has_gold": false,
+      "answer_text": "To Sherlock Holmes she is always the woman. I have seldom heard him mention her under any other name."
+    },
+    {
+      "id": "q02",
+      "rank": 3,
+      "top1": "s01-019",
+      "answer_passage": "s01-044",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "\u201cIrene Adler is married,\u201d remarked Holmes. When?\u201d \u201cYesterday.\u201d \u201cBut to whom?\u201d \u201cTo an English lawyer named Norton.\u201d \u201cBut she could not love him.\u201d \u201cI am in hopes that she does.\u201d \u201cAnd why in hopes?\u201d \u201cBecause it would spare your Majesty all fear of future annoyance."
+    },
+    {
+      "id": "q03",
+      "rank": 3,
+      "top1": "s01-048",
+      "answer_passage": "s01-048",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "\u201cVery truly yours, \u201cIRENE NORTON, n\u00e9e ADLER.\u201d \u201cWhat a woman\u2014oh, what a woman!\u201d cried the King of Bohemia, when we had all three read this epistle. \u201cDid I not tell you how quick and resolute she was?"
+    },
+    {
+      "id": "q04",
+      "rank": 8,
+      "top1": "s01-019",
+      "answer_passage": "s01-044",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "\u201cIrene Adler is married,\u201d remarked Holmes. When?\u201d \u201cYesterday.\u201d \u201cBut to whom?\u201d \u201cTo an English lawyer named Norton.\u201d \u201cBut she could not love him.\u201d \u201cI am in hopes that she does.\u201d \u201cAnd why in hopes?\u201d \u201cBecause it would spare your Majesty all fear of future annoyance."
+    },
+    {
+      "id": "q05",
+      "rank": null,
+      "top1": "s06-040",
+      "answer_passage": "s06-040",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "A shock of very bright red hair grew low over his eyes and forehead."
+    },
+    {
+      "id": "q06",
+      "rank": 2,
+      "top1": "s02-012",
+      "answer_passage": "s02-007",
+      "answer_from_gold_passage": true,
+      "answer_has_gold": true,
+      "answer_text": "You just read it for yourself, sir.\u201d I took the paper from him and read as follows: \u201cTO THE RED-HEADED LEAGUE: On account of the bequest of the late Ezekiah Hopkins, of Lebanon, Pennsylvania, U.S.A., there is now another vacancy open which entitles a member of the League to a salary of \u00a3 4 a week for purely nominal services. All red-headed men who are sound in body and mind and above the age of twenty-one years, are eligible."
+    },
+    {
+      "id": "q07",
+      "rank": 7,
+      "top1": "s02-027",
+      "answer_passage": "s02-049",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "From the time that I heard of the assistant having come for half wages, it was obvious to me that he had some strong motive for securing the situation.\u201d"
+    },
+    {
+      "id": "q08",
+      "rank": 1,
+      "top1": "s02-032",
+      "answer_passage": "s02-034",
+      "answer_from_gold_passage": true,
+      "answer_has_gold": false,
+      "answer_text": "This business at Coburg Square is serious.\u201d \u201cWhy serious?\u201d \u201cA considerable crime is in contemplation. I have every reason to believe that we shall be in time to stop it."
+    },
+    {
+      "id": "q09",
+      "rank": 10,
+      "top1": "s03-027",
+      "answer_passage": "s03-027",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "I left him then, still puffing at his black clay pipe, with the conviction that when I came again on the next evening I would find that he held in his hands all the clues which would lead up to the identity of the disappearing bridegroom of Miss Mary Sutherland."
+    },
+    {
+      "id": "q10",
+      "rank": null,
+      "top1": "s10-009",
+      "answer_passage": "s10-009",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "There are rumours of foul play in the matter, and it is said that the police have caused the arrest of the woman who had caused the original disturbance, in the belief that, from jealousy or some other motive, she may have been concerned in the strange disappearance of the bride.\u2019\u201d"
+    },
+    {
+      "id": "q11",
+      "rank": 1,
+      "top1": "s03-010",
+      "answer_passage": "s02-002",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "\u201cYou will remember that I remarked the other day, just before we went into the very simple problem presented by Miss Mary Sutherland, that for strange effects and extraordinary combinations we must go to life itself, which is always far more daring than any effort of the imagination.\u201d"
+    },
+    {
+      "id": "q12",
+      "rank": 2,
+      "top1": "s04-004",
+      "answer_passage": "s04-004",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "Charles McCarthy, who was also an ex-Australian. The men had known each other in the colonies, so that it was not unnatural that when they came to settle down they should do so as near each other as possible."
+    },
+    {
+      "id": "q13",
+      "rank": null,
+      "top1": "s11-052",
+      "answer_passage": "s11-052",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "But if it were the maids, why should your son allow himself to be accused in their place? There could be no possible reason."
+    },
+    {
+      "id": "q14",
+      "rank": 1,
+      "top1": "s04-037",
+      "answer_passage": "s04-036",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "But \u2018Cooee\u2019 is a distinctly Australian cry, and one which is used between Australians. There is a strong presumption that the person whom McCarthy expected to meet him at Boscombe Pool was someone who had been in Australia.\u201d \u201cWhat of the rat, then?\u201d Sherlock Holmes took a folded paper from his pocket and flattened it out on the table."
+    },
+    {
+      "id": "q15",
+      "rank": null,
+      "top1": "s05-030",
+      "answer_passage": "s05-030",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "\u201cHere it is,\u201d said he presently: \u201c\u2018Ku Klux Klan. A name derived from the fanciful resemblance to the sound produced by cocking a rifle."
+    },
+    {
+      "id": "q16",
+      "rank": 1,
+      "top1": "s05-038",
+      "answer_passage": "s05-038",
+      "answer_from_gold_passage": true,
+      "answer_has_gold": false,
+      "answer_text": "By the time that their sailing-ship reaches Savannah the mail-boat will have carried this letter, and the cable will have informed the police of Savannah that these three gentlemen are badly wanted here upon a charge of murder.\u201d"
+    },
+    {
+      "id": "q17",
+      "rank": 1,
+      "top1": "s06-023",
+      "answer_passage": "s06-019",
+      "answer_from_gold_passage": true,
+      "answer_has_gold": true,
+      "answer_text": "Now for the sinister cripple who lives upon the second floor of the opium den, and who was certainly the last human being whose eyes rested upon Neville St. His name is Hugh Boone, and his hideous face is one which is familiar to every man who goes much to the City."
+    },
+    {
+      "id": "q18",
+      "rank": 3,
+      "top1": "s07-034",
+      "answer_passage": "s06-022",
+      "answer_from_gold_passage": true,
+      "answer_has_gold": false,
+      "answer_text": "Clair through the window, there is no human eye which could have seen the deed. What would he do then?"
+    },
+    {
+      "id": "q19",
+      "rank": 1,
+      "top1": "s07-036",
+      "answer_passage": "s07-014",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "John Horner, 26, plumber, was brought up upon the charge of having upon the 22nd inst., abstracted from the jewel-case of the Countess of Morcar the valuable gem known as the blue carbuncle. James Ryder, upper-attendant at the hotel, gave his evidence to the effect that he had shown Horner up to the dressing-room of the Countess of Morcar upon the day of the robbery in order that he might solder the second bar of the grate, which was loose."
+    },
+    {
+      "id": "q20",
+      "rank": 1,
+      "top1": "s07-014",
+      "answer_passage": "s07-014",
+      "answer_from_gold_passage": true,
+      "answer_has_gold": true,
+      "answer_text": "John Horner, 26, plumber, was brought up upon the charge of having upon the 22nd inst., abstracted from the jewel-case of the Countess of Morcar the valuable gem known as the blue carbuncle. James Ryder, upper-attendant at the hotel, gave his evidence to the effect that he had shown Horner up to the dressing-room of the Countess of Morcar upon the day of the robbery in order that he might solder the second bar of the grate, which was loose."
+    },
+    {
+      "id": "q21",
+      "rank": 6,
+      "top1": "s07-027",
+      "answer_passage": "s07-029",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "Cocksure,\u201d said the salesman, \u201cI thought that I was out of geese, but before I finish you\u2019ll find that there is still one left in my shop. You see this little book?\u201d \u201cWell?\u201d \u201cThat\u2019s the list of the folk from whom I buy."
+    },
+    {
+      "id": "q22",
+      "rank": 2,
+      "top1": "s08-008",
+      "answer_passage": "s08-008",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "Stoner, the young widow of Major-General Stoner, of the Bengal Artillery. My sister Julia and I were twins, and we were only two years old at the time of my mother\u2019s re-marriage."
+    },
+    {
+      "id": "q23",
+      "rank": 4,
+      "top1": "s08-016",
+      "answer_passage": "s08-049",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "the speckled band!\u201d whispered Holmes. I took a step forward."
+    },
+    {
+      "id": "q24",
+      "rank": 1,
+      "top1": "s08-011",
+      "answer_passage": "s08-011",
+      "answer_from_gold_passage": true,
+      "answer_has_gold": false,
+      "answer_text": "My stepfather learned of the engagement when my sister returned and offered no objection to the marriage; but within a fortnight of the day which had been fixed for the wedding, the terrible event occurred which has deprived me of my only companion.\u201d"
+    },
+    {
+      "id": "q25",
+      "rank": 1,
+      "top1": "s09-029",
+      "answer_passage": "s09-028",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "All we wish you to do is to examine the machine and to let us know what is wrong with it.\u2019 \u201cWe went upstairs together, the colonel first with the lamp, the fat manager and I behind him. It was a labyrinth of an old house, with corridors, passages, narrow winding staircases, and little low doors, the thresholds of which were hollowed out by the generations who had crossed them."
+    },
+    {
+      "id": "q26",
+      "rank": 1,
+      "top1": "s09-047",
+      "answer_passage": "s09-047",
+      "answer_from_gold_passage": true,
+      "answer_has_gold": false,
+      "answer_text": "How our hydraulic engineer had been conveyed from the garden to the spot where he recovered his senses might have remained forever a mystery were it not for the soft mould, which told us a very plain tale. He had evidently been carried down by two persons, one of whom had remarkably small feet and the other unusually large ones."
+    },
+    {
+      "id": "q27",
+      "rank": null,
+      "top1": "s10-008",
+      "answer_passage": "s10-008",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "\u201cThe vanishing of the lady.\u201d \u201cWhen did she vanish, then?\u201d \u201cAt the wedding breakfast.\u201d \u201cIndeed. This is more interesting than it promised to be; quite dramatic, in fact.\u201d \u201cYes; it struck me as being a little out of the common.\u201d \u201cThey often vanish before the ceremony, and occasionally during the honeymoon; but I cannot call to mind anything quite so prompt as this."
+    },
+    {
+      "id": "q28",
+      "rank": null,
+      "top1": "s11-008",
+      "answer_passage": "s11-008",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "\u2018You have doubtless heard of the Beryl Coronet?\u2019 \u201c\u2018One of the most precious public possessions of the empire,\u2019 said I. \u201c\u2018Precisely.\u2019 He opened the case, and there, imbedded in soft, flesh-coloured velvet, lay the magnificent piece of jewellery which he had named."
+    },
+    {
+      "id": "q29",
+      "rank": 2,
+      "top1": "s11-008",
+      "answer_passage": "s11-019",
+      "answer_from_gold_passage": true,
+      "answer_has_gold": false,
+      "answer_text": "One of the gold corners, with three of the beryls in it, was missing. \u201c\u2018You blackguard!\u2019 I shouted, beside myself with rage."
+    },
+    {
+      "id": "q30",
+      "rank": 2,
+      "top1": "s12-008",
+      "answer_passage": "s12-006",
+      "answer_from_gold_passage": true,
+      "answer_has_gold": false,
+      "answer_text": "HOLMES,\u2014I am very anxious to consult you as to whether I should or should not accept a situation which has been offered to me as governess. I shall call at half-past ten to-morrow if I do not inconvenience you."
+    },
+    {
+      "id": "q31",
+      "rank": 3,
+      "top1": "s12-010",
+      "answer_passage": "s12-010",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "\u201c\u2018Yes, sir.\u2019 \u201c\u2018As governess?\u2019 \u201c\u2018Yes, sir.\u2019 \u201c\u2018And what salary do you ask?\u2019 \u201c\u2018I had \u00a3 4 a month in my last place with Colonel Spence Munro.\u2019 \u201c\u2018Oh, tut, tut! sweating\u2014rank sweating!\u2019 he cried, throwing his fat hands out into the air like a man who is in a boiling passion."
+    },
+    {
+      "id": "q32",
+      "rank": 2,
+      "top1": "s12-027",
+      "answer_passage": "s12-027",
+      "answer_from_gold_passage": false,
+      "answer_has_gold": false,
+      "answer_text": "A clump of copper beeches immediately in front of the hall door has given its name to the place."
+    }
+  ]
+}
