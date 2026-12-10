@@ -1,5 +1,8 @@
 # Document RAG: passage search with cited answers
 
+
+**Live demo:** <https://document-rag-1bw9.onrender.com>
+
 A retrieval augmented question answering service over a small document corpus, in Python.
 It splits the text into passages, embeds every passage with a sentence encoder, stores the
 vectors, retrieves the closest passages for a question, and answers with a sentence copied
